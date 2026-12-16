@@ -47,8 +47,8 @@ export const heroContent = {
 export const aboutContent = {
   heading: "Hello!",
   // HTML is allowed here (it is rendered with dangerouslySetInnerHTML)
-  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Peddireddy Ajay</span>, an analytical Data Analyst based in Kakinada, India, holding a B.E in Computer Science & Engineering from Prathyusha Engineering College (CGPA: 7.92/10). Proficient in SQL, Python, Power BI, Tableau, DAX, and Power Query M across data preparation, statistical modeling, and KPI reporting, I uncover revenue, margin, and risk drivers from complex datasets to deliver stakeholder-ready dashboards. Certified by IIT Madras (12-week NPTEL course "The Joy of Computing Using Python") and experienced as a Data Analyst Intern at TAP Academy.`,
-  techStack: ["SQL", "Python", "Power BI", "Tableau", "DAX", "Excel"],
+  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Peddireddy Ajay</span>, a passionate Data Analyst based in Kakinada, India. With a strong foundation in Computer Science from Prathyusha Engineering College, I specialize in transforming raw data into actionable insights using Python, SQL, and modern business intelligence tools, sharpening my skills through the placement training program at TAP Academy.`,
+  techStack: ["Python", "MySQL", "Pandas", "Power BI", "Tableau"],
 };
 
 export const skillsContent = {
